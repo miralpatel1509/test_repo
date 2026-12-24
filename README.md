@@ -1,7 +1,7 @@
 # test_repo
 Test repo
 
-[Main Details]
+([Main Details])
 
 # create main form
 1. Name
@@ -17,6 +17,6 @@ Test repo
 (https://www.w3schools.com/html/default.asp)
 (https://www.w3schools.com/css/default.asp)
 
-(![Images](https://www.w3schools.com/lib/topnav/adventure-app/images/mascot_lynx.webp))
+(![Images](https://www.toshalinfotech.com/portals/1/ToshalLogo.png))
 
 `Update my content`
