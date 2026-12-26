@@ -1,5 +1,7 @@
 # test_repo
 Test repo
+<br>
+Main updates
 
 [Main Details]
 
@@ -7,11 +9,13 @@ Test repo
 1. Name
 2. Input
 3. Submit
+4. Details
 
 ## Used full
 - HMTL
 - CSS
 - JS
+- scss
 
 # Code editor
 1. VS code
